@@ -1,0 +1,33 @@
+=== EMPLOYEES (IBM dataset) ===
+Rows: 1470, Columns: 35
+Missing values: 0
+Duplicate employee IDs: 0
+Columns with one value only (useless): ['EmployeeCount', 'Over18', 'StandardHours']
+Attrition counts: {'No': 1233, 'Yes': 237}
+Attrition rate: 16.1%
+Departments: {'Research & Development': 961, 'Sales': 446, 'Human Resources': 63}
+
+=== ATTENDANCE (synthetic) ===
+Rows: 94550, Columns: 4
+Exact duplicate rows: 470
+Missing values per column:
+EmployeeNumber      0
+Date                0
+Status              0
+HoursWorked       850
+Status labels (look for spelling and spacing problems):
+Status
+Present           67604
+WFH               13181
+Casual Leave       3846
+Sick Leave         3603
+Absent             1871
+present            1781
+Present            1779
+Work From Home      242
+WFH                 228
+wfh                 225
+sick leave          104
+SICK                 86
+Dates in dd/mm/yyyy format (others are yyyy-mm-dd): 9455
+HoursWorked min / max: 0.0 / 12.1
