@@ -98,3 +98,44 @@ Departments: R&D 961, Sales 446, HR 63.
 Write the cleaning functions in `python/etl_pipeline.py` (extract and transform).
 
 ---
+
+## Day 3 (05 Dec 2026): Cleaning with Python
+
+### Goal
+Write the Extract and Transform steps of the ETL pipeline.
+
+### What I did
+1. Wrote python/etl_pipeline.py with extract(), transform_employees(), transform_attendance()
+2. Fixed the 5 problems found on Day 2
+3. Saved clean files to data/processed and a run log to logs/etl.log
+4. Added data/processed/*.csv to .gitignore
+5. Updated README, committed and pushed (dfa29e7)
+
+### Results
+| Problem | Before | After |
+|---|---|---|
+| Duplicate rows | 470 | 0 |
+| Mixed date formats | 9,455 | 0 unreadable |
+| Status labels | 12 | 5 |
+| Missing hours | 850 | 0 (846 flagged as filled) |
+| Attendance rows | 94,550 | 94,080 |
+| Employee columns | 35 | 36 |
+
+Date range: 2026-01-01 to 2026-03-31
+
+### Problems I faced and how I fixed them
+| Problem | Cause | Fix |
+|---|---|---|
+| (none, or write yours) | | |
+
+### Things I learned
+- ETL = Extract, Transform, Load
+- Always give an explicit date format so 05/01/2026 is never misread
+- Median is safer than average for filling gaps; the flag column keeps the filled rows traceable
+- 850 missing vs 846 flagged: 4 missing values were on duplicate rows removed earlier
+- The script stops with an error if cleaning fails
+- The raw files are never changed
+
+### Tomorrow (Day 4)
+Install MySQL, add validation checks, and load the clean data into MySQL
+---
