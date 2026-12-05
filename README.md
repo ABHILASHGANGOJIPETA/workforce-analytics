@@ -35,3 +35,37 @@ using Python, MySQL, Excel and Power BI.
 4. Put the Kaggle CSV in `data/raw/`
 5. Generate attendance data: `python python/generate_attendance.py`
 6. Profile the data: `python python/profile_data.py`
+
+## Day 3 (date): Cleaning with Python
+
+### Goal
+Write the Extract and Transform steps of the ETL pipeline.
+
+### What I did
+1. Wrote python/etl_pipeline.py (extract, transform_employees, transform_attendance)
+2. Fixed 5 problems found on Day 2
+3. Saved cleaned files to data/processed and a run log to logs/etl.log
+
+### Results
+| Problem | Before | After |
+|---|---|---|
+| Duplicate rows | 470 | 0 |
+| Mixed date formats | 9,455 | 0 unreadable |
+| Status labels | 12 | 5 |
+| Missing hours | 850 | 0 (___ flagged as filled) |
+| Attendance rows | 94,550 | 94,080 |
+| Employee columns | 35 | 36 |
+
+### Problems I faced and how I fixed them
+| Problem | Cause | Fix |
+|---|---|---|
+
+### Things I learned
+- ETL = Extract, Transform, Load
+- Always give an explicit date format
+- Median is safer than average for filling gaps
+- Keep a flag column so filled values can be traced
+- Scripts should fail loudly when cleaning goes wrong
+
+### Tomorrow (Day 4)
+Add validation checks and load the clean data into MySQL
